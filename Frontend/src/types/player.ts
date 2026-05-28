@@ -1,0 +1,30 @@
+export interface Player {
+  playerId: number;
+  player: string;
+  age: number;
+  team: string;
+  pos: string;
+  g: number;
+  gs: number;
+  mp: number;
+  fg: number;
+  fga: number;
+  fg_pct: number;
+  fg3: number;
+  fg3a: number;
+  fg3_pct: number;
+  fg2: number;
+  fg2a: number;
+  fg2_pct: number;
+  efg_pct: number;
+  ft: number;
+  fta: number;
+  ft_pct: number;
+  rpg: number;
+  apg: number;
+  spg: number;
+  bpg: number;
+  tpg: number;
+  trp_dbl: number;
+  ppg: number;
+}
